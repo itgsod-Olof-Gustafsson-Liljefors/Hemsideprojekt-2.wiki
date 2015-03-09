@@ -12,4 +12,4 @@ Målet för de som går in på sidan är att på ett snabbt och enkelt sätt kun
 
 Kalle, 16 år
 
-Kalle är en pigg ungdom som är väldigt intresserad av att laga mat och har ganska mycket kunskaper inom ämnet.  Innan Kalle började på Märstars kockskola gick Kalle på ett annat gymnasium med kockinriktning men blev lätt rastlös eftersom de nästan inte alls gjorde något praktiskt. 
+Kalle är en pigg ungdom som är väldigt intresserad av att laga mat och har ganska mycket kunskaper inom ämnet.  Innan Kalle började på Märstars kockskola gick Kalle på ett annat gymnasium med kockinriktning men han blev lätt rastlös eftersom de nästan inte alls gjorde något praktiskt i det gymnasiet.   
