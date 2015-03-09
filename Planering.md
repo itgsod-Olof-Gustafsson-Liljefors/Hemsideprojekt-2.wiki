@@ -1,11 +1,15 @@
 ###  Kundbeskrivning
 
-Min skola är ett gymnasie med kockinriktining. Skolan ligger i märsta.
+Min skola är ett gymnasie med kockinriktining. Skolan ligger i märsta och heter "Märstas kockskola".
 
 ### Målgrupper
 
-Sidan är för alla ungdomar som går på skolan. Det de som går in på sidan har gemensamt är att alla har speciella "Mat tider" vilket betyder att de någon gång i veckan ska laga mat för hälften av klassen. Med hjälp av sidan kan de se viken dag som är deras tur att laga mat och vad de ska laga då. På sidan kan man också se vilken mat som serveras i skolan samt kolla schemat 
+Sidan är för alla ungdomar som går på skolan. Det de som går in på sidan har gemensamt är att alla har speciella "Mat tider" vilket betyder att de någon gång i veckan ska laga mat för hälften av klassen. Med hjälp av sidan kan de se viken dag som är deras tur att laga mat, vad man ska laga och det finns också intruktioner på hur man lagar maten. På sidan kan man också se vilken mat som serveras i skolan samt kolla schemat 
 
 Målet för de som går in på sidan är att på ett snabbt och enkelt sätt kunna ta reda på när det är deras tur att laga mat, vilken mat som det serveras i skolan eller om de bara vill kolla schemat.
 
 ### Personas ###
+
+Kalle, 16 år
+
+Kalle är en pigg ungdom som är väldigt intresserad av att laga mat och har ganska mycket kunskaper inom ämnet.  Innan Kalle började på Märstars kockskola gick Kalle på ett annat gymnasium med kockinriktning men blev lätt rastlös eftersom de nästan inte alls gjorde något praktiskt. 
