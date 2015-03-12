@@ -26,6 +26,8 @@ Sara är en glad och trevlig tjej som har börjat i Märstas kockgymnasium. Hon 
 
 3. Idag är det Saras mat-tid och hon ska laga pannkakor. Tyvärr vet hon inte riktigt hur man gör men som tur är så finns receptet och instruktionerna på hur man gör på skolans hemsida. Hon följer instruktionerna steg för steg och resultatet blev mycket bra. 
 
+4. Kalle skulle vilja skicka ett mail till hans lärare men vet inte vad hans email adress är. Så han går in på hemsidan och går till "Om oss" där han hittar namnet på läraren och lärarens email adress strax under. 
+
 ### Flödesschema
 
 #### Första sidan, hem
