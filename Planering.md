@@ -35,7 +35,7 @@ På den här sidan finns det en slider med bilder på olika maträtter som eleve
 #### Mat-tider 
 
 På den här sidan kan man se:
-* Vems tur det är.
+* Vems tur det är att laga mat.
 * Vad man ska laga
 * När man ska laga.
 * Instruktioner på hur man ska laga.
