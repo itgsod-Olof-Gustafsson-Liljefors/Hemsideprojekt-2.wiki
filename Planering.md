@@ -28,7 +28,7 @@ Sara är en glad och trevlig tjej som har börjat i Märstas kockgymnasium. Hon 
 
 ### Flödesschema
 
-#### Första sidan
+#### Första sidan, hem
 
 På den här sidan finns det en slider med bilder på olika maträtter som elever har lagat.
 
