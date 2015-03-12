@@ -47,7 +47,7 @@ På den här sidan finns det information om hur skolan startade. Man kan också 
 ### Schema
 
 På den här sidan finns schemat för de olika klasserna.
-Man kan pckså se vilken mat som serveras i skolan.
+Man kan också se vilken mat som serveras i skolan.
 
 
 
