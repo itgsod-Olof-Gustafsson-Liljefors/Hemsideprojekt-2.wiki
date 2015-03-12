@@ -14,12 +14,15 @@ Målet för de som går in på sidan är att på ett snabbt och enkelt sätt kun
 
 Kalle är en pigg ungdom som är väldigt intresserad av att laga mat och har ganska mycket kunskaper inom ämnet.  Innan Kalle började på Märstars kockskola gick Kalle på ett annat gymnasium med kockinriktning men han blev lätt rastlös eftersom de nästan inte alls gjorde något praktiskt i det gymnasiet.
 
-#### Sandra, 16 år 
+#### Sara, 16 år 
 
-Sandra är en glad och trevlig tjej som har börjat i Märstas kockgymnasium. Hon är inte så bra på att laga mat, men har på senaste tiden testat på det hemma och hon tyckte att det var väldigt kul. Det var därför hon valde gymnasiet. 
+Sara är en glad och trevlig tjej som har börjat i Märstas kockgymnasium. Hon är inte så bra på att laga mat, men har på senaste tiden testat på det hemma och hon tyckte att det var väldigt kul. Det var därför hon valde gymnasiet. 
 
 ## Scenarios 
 
-## 1. ## Swawg
+1. Det är söndag kväll och Kalle undrar vilken tid han börjar imorgon. Kalle har ingen att fråga eftersom alla hans kompisar har gått och lagt sig. Då kom han på att man kan kolla vilket schema man har på skolans hemsida så han går in och kollar upp det. 
 
+2. Det är morgon och Sara behöver äta en stabil lunch eftersom hon efter skolan ska ha en fotbollsträning. Hon vet inte om hon behöver ta med sig pengar för att äta ute eller om hon kommer kunna äta i skolan, så hon går snabbt in på skolans hemsida och får en glad överraskning när hon ser att det ska serveras köttfärsås och spaghetti. 
+
+3. Idag är det Saras mat-tid och hon ska laga pannkakor. Tyvärr vet hon inte riktigt hur man gör men som tur är så finns receptet och instruktionerna på hur man gör på skolans hemsida. Hon följer instruktionerna steg för steg och resultatet blev mycket bra. 
 
