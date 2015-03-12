@@ -18,3 +18,8 @@ Kalle är en pigg ungdom som är väldigt intresserad av att laga mat och har ga
 
 Sandra är en glad och trevlig tjej som har börjat i Märstas kockgymnasium. Hon är inte så bra på att laga mat, men har på senaste tiden testat på det hemma och hon tyckte att det var väldigt kul. Det var därför hon valde gymnasiet. 
 
+## Scenarios 
+
+## 1
+
+
