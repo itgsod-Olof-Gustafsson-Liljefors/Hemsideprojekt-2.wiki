@@ -4,7 +4,7 @@ Min skola är ett gymnasie med kockinriktining. Skolan ligger i märsta och hete
 
 ### Målgrupper
 
-Sidan är för alla ungdomar som går på skolan. Det de som går in på sidan har gemensamt är att alla har speciella "Mat tider" vilket betyder att de någon gång i veckan ska laga mat för hälften av klassen. Med hjälp av sidan kan de se viken dag som är deras tur att laga mat, vad man ska laga och det finns också intruktioner på hur man lagar maten. På sidan kan man också se vilken mat som serveras i skolan samt kolla schemat 
+Sidan är för alla ungdomar som går på skolan. Det de som går in på sidan har gemensamt är att alla har speciella "Mat-tider" vilket betyder att de någon gång i veckan ska laga mat för hälften av klassen. Med hjälp av sidan kan de se viken dag som är deras tur att laga mat, vad man ska laga och det finns också intruktioner på hur man lagar maten. På sidan kan man också se vilken mat som serveras i skolan samt kolla schemat 
 
 Målet för de som går in på sidan är att på ett snabbt och enkelt sätt kunna ta reda på när det är deras tur att laga mat, vilken mat som det serveras i skolan eller om de bara vill kolla schemat.
 
@@ -26,3 +26,16 @@ Sara är en glad och trevlig tjej som har börjat i Märstas kockgymnasium. Hon 
 
 3. Idag är det Saras mat-tid och hon ska laga pannkakor. Tyvärr vet hon inte riktigt hur man gör men som tur är så finns receptet och instruktionerna på hur man gör på skolans hemsida. Hon följer instruktionerna steg för steg och resultatet blev mycket bra. 
 
+### Flödesschema
+
+#### Första sidan
+
+På den här sidan finns det en slider med bilder på olika maträtter som elever har lagat.
+
+#### Mat-tider 
+
+På den här sidan kan man se:
+* Vems tur det är.
+* Vad man ska laga
+* När man ska laga.
+* Instruktioner på hur man ska laga.
