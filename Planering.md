@@ -8,8 +8,13 @@ Sidan är för alla ungdomar som går på skolan. Det de som går in på sidan h
 
 Målet för de som går in på sidan är att på ett snabbt och enkelt sätt kunna ta reda på när det är deras tur att laga mat, vilken mat som det serveras i skolan eller om de bara vill kolla schemat.
 
-### Personas ###
+### Personas
 
-#### Kalle, 16 år ####
+#### Kalle, 16 år 
 
-Kalle är en pigg ungdom som är väldigt intresserad av att laga mat och har ganska mycket kunskaper inom ämnet.  Innan Kalle började på Märstars kockskola gick Kalle på ett annat gymnasium med kockinriktning men han blev lätt rastlös eftersom de nästan inte alls gjorde något praktiskt i det gymnasiet.   
+Kalle är en pigg ungdom som är väldigt intresserad av att laga mat och har ganska mycket kunskaper inom ämnet.  Innan Kalle började på Märstars kockskola gick Kalle på ett annat gymnasium med kockinriktning men han blev lätt rastlös eftersom de nästan inte alls gjorde något praktiskt i det gymnasiet.
+
+#### Sandra, 16 år 
+
+Sandra är en glad och trevlig tjej som har börjat i Märstas kockgymnasium. Hon är inte så bra på att laga mat, men har på senaste tiden testat på det hemma och hon tyckte att det var väldigt kul. Det var därför hon valde gymnasiet. 
+
