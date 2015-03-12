@@ -4,7 +4,7 @@ Min skola är ett gymnasie med kockinriktining. Skolan ligger i märsta och hete
 
 ### Målgrupper
 
-Sidan är för alla ungdomar som går på skolan. Det de som går in på sidan har gemensamt är att alla har speciella "Mat-tider" vilket betyder att de någon gång i veckan ska laga mat för hälften av klassen. Med hjälp av sidan kan de se viken dag som är deras tur att laga mat, vad man ska laga och det finns också intruktioner på hur man lagar maten. På sidan kan man också se vilken mat som serveras i skolan samt kolla schemat 
+Sidan är för alla ungdomar som går på skolan. Det de som går in på sidan har gemensamt är att alla har speciella "Mat-tider" vilket betyder att de någon gång i veckan ska laga mat för hälften av klassen. Med hjälp av sidan kan de se viken dag som är deras tur att laga mat, vad man ska laga och det finns också intruktioner på hur man lagar maten. På sidan kan man också se vilken mat som serveras i skolan, kolla schemat och få lite information om hur skolan uppkom och vilka som jobbar där.
 
 Målet för de som går in på sidan är att på ett snabbt och enkelt sätt kunna ta reda på när det är deras tur att laga mat, vilken mat som det serveras i skolan eller om de bara vill kolla schemat.
 
@@ -39,3 +39,18 @@ På den här sidan kan man se:
 * Vad man ska laga
 * När man ska laga.
 * Instruktioner på hur man ska laga.
+
+#### Om oss
+
+På den här sidan finns det information om hur skolan startade. Man kan också se vilka som jobbar på skolan.
+
+### Schema
+
+På den här sidan finns schemat för de olika klasserna.
+Man kan pckså se vilken mat som serveras i skolan.
+
+
+
+
+
+
