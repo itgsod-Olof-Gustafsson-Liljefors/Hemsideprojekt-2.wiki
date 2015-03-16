@@ -28,11 +28,25 @@ Sara är en glad och trevlig tjej som har börjat i Märstas kockgymnasium. Hon 
 
 4. Kalle skulle vilja skicka ett mail till hans lärare men vet inte vad hans email adress är. Så han går in på hemsidan och går till "Om oss" där han hittar namnet på läraren och lärarens email adress strax under. 
 
+### Mock-up
+
+
+### Crap och Rule of Thirds
+
+Contrast: 
+
+Repetition:
+
+Alignment:
+
+Proximity: 
+
+
 ### Flödesschema
 
 #### Första sidan, hem
 
-På den här sidan finns det en slider med bilder på olika maträtter som elever har lagat.
+På den här sidan finns det en slider med bilder på olika maträtter som elever har lagat. Samt en bild på eleven som har gjort det.
 
 #### Mat-tider 
 
