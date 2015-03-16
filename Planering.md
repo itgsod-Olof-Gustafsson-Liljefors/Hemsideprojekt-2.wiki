@@ -38,6 +38,9 @@ Alignment:
 
 Proximity: 
 
+### Färgtema 
+
+Jag har valt ett komplementäriskt färgtema med färgerna gult och blått. Detta på grund av att man lätt kommer kunna skapa en kontrast mellan färgerna så man lätt kan förstå vad som är viktigt. Jag har valt just de här färgerna eftersom att gult symboliserar mat och jag gör en hemsida för ett kockgymnasium. 
 
 ### Flödesschema
 
@@ -61,7 +64,6 @@ På den här sidan finns det information om hur skolan startade. Man kan också 
 
 På den här sidan finns schemat för de olika klasserna.
 Man kan också se vilken mat som serveras i skolan.
-
 
 
 
