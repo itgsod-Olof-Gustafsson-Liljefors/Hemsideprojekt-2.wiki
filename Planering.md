@@ -30,7 +30,7 @@ Sara är en glad och trevlig tjej som har börjat i Märstas kockgymnasium. Hon 
 
 ### Crap och Rule of Thirds
 
-Contrast: 
+Contrast: :dancers: 
 
 Repetition:
 
@@ -38,6 +38,7 @@ Alignment:
 
 Proximity: 
 
+Rule of thirds: 
 ### Färgtema 
 
 Jag har valt ett komplementäriskt färgtema med färgerna gult och blått. Detta på grund av att man lätt kommer kunna skapa en kontrast mellan färgerna så man lätt kan förstå vad som är viktigt. Jag har valt just de här färgerna eftersom att gult symboliserar mat och jag gör en hemsida för ett kockgymnasium. 
