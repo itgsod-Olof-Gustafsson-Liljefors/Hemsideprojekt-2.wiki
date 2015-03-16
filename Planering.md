@@ -30,7 +30,7 @@ Sara är en glad och trevlig tjej som har börjat i Märstas kockgymnasium. Hon 
 
 ### Crap och Rule of Thirds
 
-Contrast: :dancers: 
+Contrast: :rabbit:  :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: 
 
 Repetition:
 
@@ -65,7 +65,6 @@ På den här sidan finns det information om hur skolan startade. Man kan också 
 
 På den här sidan finns schemat för de olika klasserna.
 Man kan också se vilken mat som serveras i skolan.
-
 
 
 
