@@ -30,13 +30,14 @@ Sara är en glad och trevlig tjej som har börjat i Märstas kockgymnasium. Hon 
 
 ### Crap och Rule of Thirds
 
-Contrast: :rabbit:  :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: :rabbit: 
+Contrast: Den gula färgen kommer att vara på hela sidan samt en gul bild i bakgrunden. Den blåa färgen kommer att vara kontrasten på sidan, den kommer att finnas på ställen där man vill att han/hon som kollar på sidan ska kolla.
 
-Repetition:
+Repetition: Jag kommer inte att använda mig utav repetition
 
-Alignment:
+Alignment: Tabellerna på sida kommer att att ligga i alignment så att de är tydliga, strukturerade och lätta att läsa. 
 
-Proximity: 
+Proximity:. Ett exempel på hur jag ska använda mig utav proximity i tabellerna på hemsidan är t.ex. på sidan "Mat-tider 1/2" där det kommer att stå "Mat" och under den kommer det att stå olika maträtter som ligger under varandra så att man lätt kommer att kunna se de olika maträtterna som man ska laga. Jag kommer att använda mig utav proximity eftersom det kommer att bli tydligt och det kommer vara lätt att läsa. 
+
 
 Rule of thirds: 
 ### Färgtema 
@@ -65,7 +66,5 @@ På den här sidan finns det information om hur skolan startade. Man kan också 
 
 På den här sidan finns schemat för de olika klasserna.
 Man kan också se vilken mat som serveras i skolan.
-
-
 
 
