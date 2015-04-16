@@ -32,7 +32,7 @@ Sara är en glad och trevlig tjej som har börjat i Märstas kockgymnasium. Hon 
 
 Contrast: Den gula färgen kommer att vara på hela sidan samt en gul bild i bakgrunden. Den blåa färgen kommer att vara kontrasten på sidan, den kommer att finnas på ställen där man vill att han/hon som kollar på sidan ska kolla.
 
-Repetition: Jag kommer inte att använda mig utav repetition
+Repetition: Repetitionen jag kommer att använda mig av i tabellen för mat-tider. Där kommer det att ligga olika datum under varandra som repeteras om och om igen.
 
 Alignment: Tabellerna på sida kommer att att ligga i alignment så att de är tydliga, strukturerade och lätta att läsa. 
 
@@ -42,7 +42,7 @@ Proximity:. Ett exempel på hur jag ska använda mig utav proximity i tabellerna
 Rule of thirds: 
 ### Färgtema 
 
-Jag har valt ett komplementäriskt färgtema med färgerna gult och blått. Detta på grund av att man lätt kommer kunna skapa en kontrast mellan färgerna så man lätt kan förstå vad som är viktigt. Jag har valt just de här färgerna eftersom att gult symboliserar mat och jag gör en hemsida för ett kockgymnasium. 
+Jag har valt ett komplementäriskt färgtema med färgerna gult och blått. Detta på grund av att man lätt kommer kunna skapa en kontrast mellan färgerna så man lätt kan förstå vad som är viktigt. Jag har valt just de här färgerna eftersom att gult symboliserar mat och jag gör en hemsida för ett kockgymnasium. Det kommer att vara mest gult och det blåa kommer att användas som kontrast.  
 
 ### Flödesschema
 
